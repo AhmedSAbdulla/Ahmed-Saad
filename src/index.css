@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@theme {
+  --color-primary: oklch(75% 0.18 155);
+  --color-secondary: oklch(70% 0.05 260);
+  --color-accent: oklch(85% 0.1 160);
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: oklch(15% 0.02 260);
+  background-image:
+    radial-gradient(circle at 0% 0%, oklch(25% 0.05 155 / 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 100% 100%, oklch(25% 0.05 260 / 0.1) 0%, transparent 50%);
+  color: white;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+.glass {
+  background: oklch(100% 0 0 / 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid oklch(100% 0 0 / 0.08);
+}
+
+.glass-hover:hover {
+  background: oklch(100% 0 0 / 0.06);
+  border-color: oklch(100% 0 0 / 0.15);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
