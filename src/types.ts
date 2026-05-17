@@ -29,4 +29,5 @@ export interface ContactDetail {
   icon: ReactNode;
   title: string;
   info: string;
+  link: string;
 }
